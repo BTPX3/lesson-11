@@ -5,25 +5,26 @@
 
 # Структура SCSS
 scss/
-├── abstracts/
-│   ├── _index.scss
-│   ├── _mixins.scss
-│   └── _variables.scss
-├── media/
-│   ├── _images.scss
-│   ├── _mobile.scss
-│   └── _tablet.scss
-├── parts/
-│   ├── _about.scss
-│   ├── _buttons.scss
-│   ├── _footer.scss
-│   ├── _header.scss
-│   ├── _hero.scss
-│   ├── _projects.scss
-│   └── _work.scss
-├── _normalize.scss
-├── _old.scss
-├── style.scss
+abstracts/
+│index.scss
+│_mixins.scss
+│_variables.scss
+media/
+│_images.scss
+│_mobile.scss
+│_tablet.scss
+parts/
+│_about.scss
+│_buttons.scss
+│_footer.scss
+│_header.scss
+│_hero.scss
+│_projects.scss
+│_work.scss
+←
+│_normalize.scss
+│_old.scss
+│style.scss
 
 # Використані можливості SCSS
 Partial-файли — стилі секцій винесено в окремі файли.
