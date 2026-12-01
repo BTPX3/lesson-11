@@ -42,7 +42,7 @@ CSS Custom Properties — збережено для використання б�
 npm install -g sass
 
 ## Автоматична компіляція:
-sass --watch scss/main.scss:css/style.css
+sass scss/style.scss css/style.css --watch --style=compressed
 
 Скомпільований файл css/style.css підключено до index.html.
 
