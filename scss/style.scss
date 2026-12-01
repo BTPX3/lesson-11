@@ -2,7 +2,6 @@
 @use "old";
 
 @use "media/images";
-@use "media/mobile";
 @use "media/tablet";
 
 @use "abstracts/index";
@@ -14,3 +13,5 @@
 @use "parts/hero";
 @use "parts/projects";
 @use "parts/work";
+
+@use "media/mobile";
