@@ -4,9 +4,10 @@
 Переписано стилі обраних секцій проєкту на SCSS зі збереженням початкового вигляду сторінки та CSS Custom Properties (var(--...)).
 
 # Структура SCSS
+```text
 scss/
 ├── abstracts/
-│   ├── _index.scss
+│   ├── index.scss
 │   ├── _mixins.scss
 │   └── _variables.scss
 ├── media/
@@ -23,7 +24,8 @@ scss/
 │   └── _work.scss
 ├── _normalize.scss
 ├── _old.scss
-├── style.scss
+└── style.scss
+```
 
 # Використані можливості SCSS
 Partial-файли — стилі секцій винесено в окремі файли.
@@ -40,7 +42,7 @@ CSS Custom Properties — збережено для використання б�
 npm install -g sass
 
 ## Автоматична компіляція:
-sass --watch scss/main.scss:css/style.css
+sass scss/style.scss css/style.css --watch --style=compressed
 
 Скомпільований файл css/style.css підключено до index.html.
 
