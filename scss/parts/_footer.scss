@@ -1,0 +1,22 @@
+@use "../abstracts/index" as inx;
+
+.footer {
+  @include inx.equal-paddings(50px, 50px);
+  background: var(--accent-color);
+  color: inx.$white-color;
+
+  &__wrap {
+    max-width: 220px;
+  }
+
+  &__title {
+    margin: 0 0 20px 0;
+    font-size: 21px;
+    font-weight: 200;
+  }
+
+  &__description {
+    margin: 0;
+    font-size: 13px;
+  }
+}

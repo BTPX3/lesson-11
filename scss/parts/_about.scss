@@ -1,0 +1,23 @@
+@use "../abstracts/index" as inx;
+
+.about {
+  @include inx.equal-paddings(110px, 100px);
+  background: inx.$white-color;
+  text-align: center;
+
+  &__wrap {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    color: inx.$text-dark-color;
+    margin: 0 0 50px 0;
+    font-size: 32px;
+    font-weight: 500;
+  }
+
+  &__description:last-child {
+    margin: 0;
+  }
+}

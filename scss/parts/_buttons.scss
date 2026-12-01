@@ -1,0 +1,27 @@
+@use "../abstracts/index" as inx;
+
+.btn {
+  background-color: var(--accent-color);
+  color: inx.$white-color;
+  padding: 23px 55px;
+  border: none;
+  letter-spacing: 1.6px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: #274160;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(52, 84, 122, 0.35);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(52, 84, 122, 0.2);
+  }
+}

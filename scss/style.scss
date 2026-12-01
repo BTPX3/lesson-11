@@ -1,0 +1,16 @@
+@use "normalize";
+@use "old";
+
+@use "media/images";
+@use "media/mobile";
+@use "media/tablet";
+
+@use "abstracts/index";
+
+@use "parts/about";
+@use "parts/buttons";
+@use "parts/footer";
+@use "parts/header";
+@use "parts/hero";
+@use "parts/projects";
+@use "parts/work";

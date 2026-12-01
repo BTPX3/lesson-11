@@ -1,0 +1,23 @@
+
+body {
+  background: var(--main-bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  line-height: var(--line-height);
+}
+
+.container {
+  box-sizing: border-box;
+  padding: 0 calc(50vw - calc(var(--container-size) / 2));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

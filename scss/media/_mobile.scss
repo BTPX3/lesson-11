@@ -1,0 +1,68 @@
+@use "../abstracts/index" as inx;
+
+@media screen and (max-width: 1200px) {
+  :root {
+    --container-size: 900px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --container-size: 600px;
+  }
+
+  .projects__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .header__nav-list {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  :root {
+    --container-size: 350px;
+  }
+
+  .hero {
+    @include inx.equal-paddings(120px, 100px);
+  }
+
+  .work {
+    @include inx.equal-paddings(80px, 50px);
+    gap: 25px;
+  }
+
+  .work__video-preview {
+    height: 240px;
+  }
+  .projects__list {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .hero__title {
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 25px;
+  }
+
+  .hero__description {
+    margin-bottom: 25px;
+  }
+
+  .about,
+  .projects {
+    @include inx.equal-paddings(50px, 50px);
+  }
+
+  .about__title,
+  .projects__title,
+  .work__title {
+    font-size: 26px;
+    margin-bottom: 25px;
+  }
+}
